@@ -270,7 +270,7 @@ export default function Home() {
                 >
                   {CATEGORIES.map((cat) => (
                     <a
-                      key={cat.slug}
+                      key={cat.name}
                       href="#urunler"
                       onClick={() => {
                         setSelectedCat(cat.name);
@@ -571,7 +571,7 @@ export default function Home() {
             <div className="font-semibold text-xs uppercase tracking-wider opacity-60 mb-3">Kategoriler</div>
             <ul className="space-y-2 text-xs opacity-80">
               {CATEGORIES.map((cat) => (
-                <li key={cat.slug}><a href="#kategoriler" className="hover:opacity-100">{cat.name}</a></li>
+                <li key={cat.name}><a href="#kategoriler" className="hover:opacity-100">{cat.name}</a></li>
               ))}
             </ul>
           </div>
